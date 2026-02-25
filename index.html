@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>هدية رومانسية لوسام 💖</title>
+<style>
+body, html{margin:0;padding:0;font-family:'Amiri', serif;background:#fff0f5;color:#5a3e36;scroll-behavior:smooth;}
+h1,h2,h3{margin:10px 0;font-family:'Amiri', serif;}
+p{line-height:1.8;font-size:18px;}
+a{color:#c49b63;text-decoration:none;}
+
+/* شاشة الباسورد */
+#password-screen{position:fixed;top:0;left:0;width:100%;height:100%;background:#ffe4e1;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;backdrop-filter:blur(4px);z-index:1000;}
+#pass-input{padding:15px;font-size:20px;margin:10px;border-radius:8px;border:1px solid #c49b63;}
+#submit-pass{padding:12px 25px;font-size:18px;cursor:pointer;background:#c49b63;color:white;border:none;border-radius:8px;transition:0.3s;}
+#submit-pass:hover{background:#a36d43;}
+#pass-msg{margin-top:15px;font-weight:bold;color:#b33;font-size:18px;}
+
+/* الموقع */
+#main-site{display:none;}
+section{padding:60px 20px;}
+.fade-in{opacity:0;transform:translateY(30px);transition: all 1s;}
+.fade-in.visible{opacity:1;transform:translateY(0);}
+.gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:20px;}
+.gallery img{width:100%;height:250px;object-fit:cover;border-radius:15px;transition:transform 0.4s,box-shadow 0.4s;}
+.gallery img:hover{transform:scale(1.05);box-shadow:0 10px 20px rgba(0,0,0,0.3);}
+.messages{background:#fff5f8;padding:25px;border-radius:20px;margin:25px 0;box-shadow:0 5px 15px rgba(0,0,0,0.1);}
+</style>
+</head>
+<body>
+
+<!-- شاشة الباسورد + المقلب -->
+<div id="password-screen">
+  <h2>اكتبي الباسورد يا وسام 😘</h2>
+  <input type="password" id="pass-input" placeholder="اكتبي هنا">
+  <button id="submit-pass">دخول</button>
+  <p id="pass-msg"></p>
+  <audio id="laugh" src="https://www.myinstants.com/media/sounds/funny-laugh.mp3"></audio>
+  <!-- صوت رومانسي بعد إدخال الباسورد -->
+  <audio id="voice1" src="https://example.com/romantic1.mp3"></audio>
+  <audio id="voice2" src="https://example.com/romantic2.mp3"></audio>
+</div>
+
+<!-- الموقع -->
+<div id="main-site">
+
+<!-- الموسيقى -->
+<audio id="bg-music" src="https://w.soundcloud.com/player/?url=https%3A//api.soundcloud.com/tracks/soundcloud%253Atracks%253A1962968543" loop></audio>
+
+<!-- الصفحة الرئيسية -->
+<section id="home" class="fade-in" style="text-align:center;">
+  <h1>أهلاً وسام 💖</h1>
+  <p>دي هديتك مني، كل حاجة معمولة مخصوص ليكي. 🌹</p>
+</section>
+
+<!-- عن وسام -->
+<section id="about" class="fade-in">
+  <h2>عن وسام 🌸</h2>
+  <p>جميلة، هادئة، ملاك، تحفة، أنيقة، مجتهدة، محترمة، بنت أصول.</p>
+</section>
+
+<!-- الرسائل والأدعية -->
+<section id="messages" class="fade-in">
+  <h2>رسائل حب وأدعية ❤️</h2>
+  <div class="messages">
+    <p>بحبك من قلبي ومهما حصل هفضل مستنيكي 💖</p>
+    <p>ربنا يوفقك دايمًا في حياتك، ويحققلك كل أحلامك 🙏</p>
+    <p>دعاء نصيبنا يا رب يكون مكتوب ويديم بينا الحب والسعادة 🌹</p>
+    <p>يا رب تحفظك من أي حاجة وحشة، وتملأ قلبك فرحة وحب 💕</p>
+    <p>مهما طال الزمن هفضل مستنيكي وأحبك بكل صدق ❤️</p>
+    <p>ربنا يجعل أيامك كلها فرح ونجاح وكل أمنياتك تتحقق 🙏</p>
+    <p>كل يوم بشوفك فيه أحلى من اليوم اللي قبله 💖</p>
+    <p>يا رب الدنيا كلها تحبك زي ما أنا بحبك 💌</p>
+  </div>
+</section>
+
+<!-- المعرض -->
+<section id="gallery" class="fade-in">
+  <h2>المعرض الرومانسي 🖼️</h2>
+  <div class="gallery">
+    <img src="https://i.postimg.cc/Ss4xssq5/mʿqwl-ma-nʿwd-ahbab.jpg" alt="صورة 1">
+    <img src="https://i.postimg.cc/8PcPsxQk/download-(11).jpg" alt="صورة 2">
+    <img src="https://i.postimg.cc/FzRmdk60/download-(10).jpg" alt="صورة 3">
+    <img src="https://i.postimg.cc/CLRSwDks/mʿqwll.jpg" alt="صورة 4">
+    <img src="https://i.postimg.cc/L5nK6Kq7/btshbh-ʿlya-msh-fakr-ʿnya.jpg" alt="صورة 5">
+    <img src="https://i.postimg.cc/Px502sMQ/download-(9).jpg" alt="صورة 6">
+    <img src="https://i.postimg.cc/nLHWhbNt/download-(8).jpg" alt="صورة 7">
+    <img src="https://i.postimg.cc/g2dp871J/roses.jpg" alt="ورد">
+    <img src="https://i.postimg.cc/XJTSJ1w0/download-(7).jpg" alt="خيل">
+    <img src="https://i.postimg.cc/RZMrNHnw/beautiful-roses.jpg" alt="ورد">
+    <img src="https://i.postimg.cc/hjQ6H8Nk/download-(6).jpg" alt="فارس">
+    <img src="https://i.postimg.cc/28DMKZGK/download-(5).jpg" alt="صورة 12">
+    <img src="https://i.postimg.cc/VNpHBr5p/image.jpg" alt="صورة 13">
+    <img src="https://i.postimg.cc/sDsHcRDD/image.jpg" alt="صورة 14">
+    <img src="https://i.postimg.cc/zBTpCxsX/download-(4).jpg" alt="صورة 15">
+    <img src="https://i.postimg.cc/NjL4JGhF/download-(3).jpg" alt="صورة 16">
+    <img src="https://i.postimg.cc/13gG0W6P/download-(2).jpg" alt="صورة 17">
+    <img src="https://i.postimg.cc/XYT9JVT4/download-(1).jpg" alt="صورة 18">
+    <img src="https://i.postimg.cc/zBqHQpLH/download.jpg" alt="صورة 19">
+    <img src="https://i.postimg.cc/281bg151/a-swan-swimming-in-a-lake.jpg" alt="بجعة">
+    <img src="https://i.postimg.cc/nrgzn1Lj/wallpaper.jpg" alt="صورة 21">
+    <img src="https://i.postimg.cc/43s34yJf/Swan-Pictures.jpg" alt="بجعة">
+  </div>
+</section>
+
+</div>
+
+<script>
+  // Fade-in effect
+  const faders = document.querySelectorAll('.fade-in');
+  const appearOptions = { threshold: 0.2 };
+  const appearOnScroll = new IntersectionObserver(function(entries, observer){
+    entries.forEach(entry => {
+      if(entry.isIntersecting){
+        entry.target.classList.add('visible');
+        observer.unobserve(entry.target);
+      }
+    });
+  }, appearOptions);
+  faders.forEach(fader => appearOnScroll.observe(fader));
+
+  // باسورد + المقلب + تشغيل الموسيقى + الصوت الرومانسي
+  const correctPass = "𝑰 𝑳𝑶𝑽𝑬 𝒀𝑶𝑼 𝑺𝑨𝑴𝑨𝑺𝑰𝑰𝑴𝑶𝑶𝑶";
+  const input = document.getElementById("pass-input");
+  const btn = document.getElementById("submit-pass");
+  const msg = document.getElementById("pass-msg");
+  const laugh = document.getElementById("laugh");
+  const voice1 = document.getElementById("voice1");
+  const voice2 = document.getElementById("voice2");
+  const site = document.getElementById("main-site");
+  const music = document.getElementById("bg-music");
+
+  btn.addEventListener("click", function(){
+    if(input.value === correctPass){
+      document.getElementById("password-screen").style.display = "none";
+      site.style.display = "block";
+      music.play();
+      voice1.play(); // أنا بحبك أوي يا وسام ...
+      voice1.onended = function(){
+        voice2.play(); // I LOVE YOU SAMASIMO
+      }
+    } else {
+      laugh.play();
+      msg.textContent = "ههههه غلط! جربي تاني 😉";
+      input.value = "";
+    }
+  });
+</script>
+
+</body>
+</html>
